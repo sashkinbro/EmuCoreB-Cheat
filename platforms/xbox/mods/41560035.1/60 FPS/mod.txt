@@ -1,0 +1,16 @@
+name: 60 FPS
+description: 60 frames a second instead of 30, the game and its movies at their normal speed.
+author: icup321 (XboxGraphicalPatches); xbased port
+
+# Ultimate Spider-Man (USA). The presentation interval (0x4C0904) and the
+# frame time (0x4889D8, 0x4E3C18) go from two vblanks to one, as in the
+# database's 60 FPS.ips. The game also ends each frame with a wait of its own
+# (0x17D5A8), until GetTickCount's whole milliseconds go past the frame time:
+# 17 of them against a vblank's 16.68, so once a second a frame came a vblank
+# late (58.8 fps, #965). The wait compares with 1/64 s (0x489094) here: it is
+# over at 16 ms, and the vblank paces the frames.
+[default.xbe]
+0x004889DA: 08 3D -> 88 3C
+0x004C0904: 02 -> 01
+0x004E3C1A: 08 3D -> 88 3C
+0x0017D5CB: D8 89 48 00 -> 94 90 48 00

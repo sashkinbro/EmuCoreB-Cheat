@@ -1,0 +1,94 @@
+{
+ "schemaVersion": 2,
+ "id": "54540003-max-payne",
+ "platform": "xbox",
+ "title": "Max Payne",
+ "identities": [
+  {"titleId": "54540003"}
+ ],
+ "builds": [],
+ "sourceUrl": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer/blob/fad32e3f3daff719d5f917425b7fc0b49ec64ad7/cheats/TT-003_54540003.txt",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "infinite-health",
+   "title": "Infinite Health",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "w32 [0x00519DC0]+0x2CF 0x7F7FFFFF"
+   ]
+  },
+  {
+   "id": "infinite-ammo-in-clip",
+   "title": "Infinite Ammo in Clip",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "w8 [[[0x004E3890]+0x364]+0xC]+0x1E3 0x63"
+   ]
+  },
+  {
+   "id": "infinite-painkillers",
+   "title": "Infinite Painkillers",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "w8 [[[0x004E3890]+0x364]+0x10]+0x152 0x63"
+   ]
+  },
+  {
+   "id": "bullets-cannot-hit-you",
+   "title": "Bullets Cannot Hit You",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "w8 [0x00519DC0]+0x249 0x00"
+   ]
+  },
+  {
+   "id": "never-limp-when-low-on-health",
+   "title": "Never Limp When Low on Health",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "w8 [0x00519DC0]+0x253 0x00"
+   ]
+  },
+  {
+   "id": "rapid-fire",
+   "title": "Rapid Fire",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "w8 [0x00519DC0]+0x370 0x00"
+   ]
+  },
+  {
+   "id": "immortality",
+   "title": "Immortality",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "w8 [0x00519DC0]+0x46C 0x01"
+   ]
+  },
+  {
+   "id": "invincibility",
+   "title": "Invincibility",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "w8 [0x00519DC0]+0x46E 0x01"
+   ]
+  }
+ ]
+}

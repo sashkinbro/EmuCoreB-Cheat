@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 2,
+ "id": "53450038-super-monkey-ball-deluxe",
+ "platform": "xbox",
+ "title": "Super Monkey Ball Deluxe",
+ "identities": [
+  {"titleId": "53450038"}
+ ],
+ "builds": [
+  {
+   "xbeTime": "4201E6C2",
+   "release": ""
+  }
+ ],
+ "sourceUrl": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer/blob/fad32e3f3daff719d5f917425b7fc0b49ec64ad7/cheats/SE-056_53450038.txt",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "debug-menu",
+   "title": "Debug Menu",
+   "author": "Joshua-1248",
+   "category": "debug",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x4201E6C2",
+    "if8 0x00892118 < 0x3",
+    "w8 0x00892118 0x03",
+    "end",
+    "end"
+   ]
+  }
+ ]
+}

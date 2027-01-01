@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "sources": [
+  {
+   "name": "Xemu Cheat Engine and Trainer", "author": "Joshua-1248 (Josh_7774), with codes by LuC-iTA",
+   "url": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer",
+   "commit": "fad32e3f3daff719d5f917425b7fc0b49ec64ad7", "date": "2026-08-09", "license": "MIT",
+   "use": "converted", "what": "codes on virtual addresses, in platforms/xbox/packs and unconfirmed/xbox"
+  },
+  {
+   "name": "Ninja Gaiden Black Trainer for xemu", "author": "aNdreyyy1338",
+   "url": "https://github.com/aNdreyyy1338/ngb-xemu-trainer",
+   "commit": "f7b430b0383da70bf487a1b9368229a71ef49845", "date": "2026-10-04", "license": "MIT",
+   "use": "converted", "what": "platforms/xbox/packs/5443000d-ninja-gaiden-black.json"
+  },
+  {
+   "name": "xbased", "author": "crazyriddler, Spook50, icup321 and the contributors of xbased",
+   "url": "https://github.com/crazyriddler/xbased",
+   "commit": "14f2164a8e914ff3e2a320339688fb7716db324a", "date": "2026-12-31", "license": "GPL-3.0-or-later",
+   "use": "copied", "what": "platforms/xbox/mods as it is; the nine cheats of Halo: Combat Evolved, converted"
+  },
+  {
+   "name": "XPatch360", "author": "bobber360",
+   "url": "https://github.com/bobber360/XPatch360",
+   "commit": "2600e51e1f6495636f33ff702f21daae6f90dcab", "date": "2026-12-26", "license": "MIT",
+   "use": "converted", "what": "the patches whose only author is bobber360, in platforms/xbox360/patches"
+  },
+  {
+   "name": "Xenia Canary game patches", "author": "the authors named in each file",
+   "url": "https://github.com/xenia-canary/game-patches",
+   "commit": "9f74bebc7d25bbbbbd8cee2a18349255a002be04", "date": "2027-01-01", "license": null,
+   "use": "linked", "what": "platforms/xbox360/patches.json names each file, its address at this commit and its SHA-256; nothing of it is copied here"
+  }
+ ]
+}

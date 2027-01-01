@@ -1,0 +1,5 @@
+* text eol=lf
+platforms/** -text
+unconfirmed/** -text
+platforms.json -text
+LICENSES/** -text

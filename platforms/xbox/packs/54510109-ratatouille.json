@@ -1,0 +1,139 @@
+{
+ "schemaVersion": 2,
+ "id": "54510109-ratatouille",
+ "platform": "xbox",
+ "title": "Ratatouille",
+ "identities": [
+  {"titleId": "54510109"}
+ ],
+ "builds": [
+  {
+   "check": "four bytes of its code",
+   "release": "USA"
+  }
+ ],
+ "sourceUrl": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer/blob/fad32e3f3daff719d5f917425b7fc0b49ec64ad7/cheats/TQ-265_54510109.txt",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "unlock-gusteaucombo-in-secrets",
+   "title": "Unlock Gusteaucombo in Secrets",
+   "author": "LuC-iTA",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Go to Secrets and turn Gusteaucombo on to unlock all contents.",
+   "lines": [
+    "if8 0x00050D96 == 0x6A",
+    "if8 0x0005D66F == 0x6A",
+    "if8 0x00050A0C == 0x6A",
+    "if8 0x0005256A == 0x6A",
+    "w8 0x005799CC 0x01",
+    "end",
+    "end",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "enemies-aren-t-alarmed-if-they-see-you",
+   "title": "Enemies Aren't Alarmed If They See You",
+   "author": "LuC-iTA",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if8 0x00050D96 == 0x6A",
+    "if8 0x0005D66F == 0x6A",
+    "if8 0x00050A0C == 0x6A",
+    "if8 0x0005256A == 0x6A",
+    "w32 0x0006C32C 0x00AAE9C0",
+    "w32 0x0006C330 0x8B900000",
+    "end",
+    "end",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "jump-in-mid-air",
+   "title": "Jump in Mid-Air",
+   "author": "LuC-iTA",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if8 0x00050D96 == 0x6A",
+    "if8 0x0005D66F == 0x6A",
+    "if8 0x00050A0C == 0x6A",
+    "if8 0x0005256A == 0x6A",
+    "w16 0x00050D96 0x026A",
+    "w16 0x0005D66F 0x026A",
+    "w16 0x00050A0C 0x026A",
+    "w16 0x0005256A 0x026A",
+    "end",
+    "end",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "disable-hud",
+   "title": "Disable HUD",
+   "author": "LuC-iTA",
+   "category": "technical",
+   "format": "xbox-code-lines",
+   "note": "To see it again, turn this off and turn on Show HUD.",
+   "lines": [
+    "if8 0x00050D96 == 0x6A",
+    "if8 0x0005D66F == 0x6A",
+    "if8 0x00050A0C == 0x6A",
+    "if8 0x0005256A == 0x6A",
+    "w8 0x003273F0 0x01",
+    "end",
+    "end",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "show-hud",
+   "title": "Show HUD",
+   "author": "LuC-iTA",
+   "category": "technical",
+   "format": "xbox-code-lines",
+   "note": "Undoes Disable HUD.",
+   "lines": [
+    "if8 0x00050D96 == 0x6A",
+    "if8 0x0005D66F == 0x6A",
+    "if8 0x00050A0C == 0x6A",
+    "if8 0x0005256A == 0x6A",
+    "w8 0x003273F0 0x00",
+    "end",
+    "end",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "debug-popup-menu",
+   "title": "Debug Popup Menu",
+   "author": "LuC-iTA",
+   "category": "debug",
+   "format": "xbox-code-lines",
+   "note": "Hold Y to open it, the D-pad moves and switches. Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if8 0x00050D96 == 0x6A",
+    "if8 0x0005D66F == 0x6A",
+    "if8 0x00050A0C == 0x6A",
+    "if8 0x0005256A == 0x6A",
+    "w16 0x00247B1A 0x9090",
+    "w32 0x002478A0 0x90909090",
+    "w16 0x002478A4 0x9090",
+    "end",
+    "end",
+    "end",
+    "end"
+   ]
+  }
+ ]
+}

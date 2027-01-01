@@ -1,0 +1,152 @@
+{
+ "schemaVersion": 2,
+ "id": "41560020-doom-3",
+ "platform": "xbox",
+ "title": "Doom 3",
+ "identities": [
+  {"titleId": "41560020"}
+ ],
+ "builds": [
+  {
+   "xbeTime": "420A6E69",
+   "release": "NTSC"
+  },
+  {
+   "xbeTime": "420A6A2A",
+   "release": "PAL (Infinite Ammo only)"
+  }
+ ],
+ "sourceUrl": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer/blob/fad32e3f3daff719d5f917425b7fc0b49ec64ad7/cheats/AV-032_41560020.txt",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "infinite-health-999",
+   "title": "Infinite Health (999)",
+   "author": "Joshua-1248",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 [0x005FE4B0]+0x88 0x000003E7",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-health-9999",
+   "title": "Infinite Health (9999)",
+   "author": "Joshua-1248",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 [0x005FE4B0]+0x88 0x0000270F",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-armor-999",
+   "title": "Infinite Armor (999)",
+   "author": "Joshua-1248",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 [[0x005FE4B0]+0x8F8]+0x944 0x000003E7",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-armor-9999",
+   "title": "Infinite Armor (9999)",
+   "author": "Joshua-1248",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 [[0x005FE4B0]+0x8F8]+0x944 0x0000270F",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-stamina",
+   "title": "Infinite Stamina",
+   "author": "Joshua-1248",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 [[0x005FE4B0]+0x8F8]+0xBA4 0x41C00000",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-ammo",
+   "title": "Infinite Ammo",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w16 0x001007B2 0x9090",
+    "else",
+    "if32 0x00010114 == 0x420A6A2A",
+    "w16 0x001007B2 0x9090",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-ammo-no-reload",
+   "title": "Infinite Ammo, No Reload",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 0x001466F6 0x90909090",
+    "end"
+   ]
+  },
+  {
+   "id": "widescreen-16-9",
+   "title": "Widescreen 16:9",
+   "author": "Josh_7774",
+   "category": "technical",
+   "format": "xbox-code-lines",
+   "note": "Use one of the three.",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 0x004FB0FC 0x40D80000",
+    "end"
+   ]
+  },
+  {
+   "id": "widescreen-16-10",
+   "title": "Widescreen 16:10",
+   "author": "Josh_7774",
+   "category": "technical",
+   "format": "xbox-code-lines",
+   "note": "Use one of the three.",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 0x004FB0FC 0x40F00000",
+    "end"
+   ]
+  },
+  {
+   "id": "widescreen-21-9",
+   "title": "Widescreen 21:9",
+   "author": "Josh_7774",
+   "category": "technical",
+   "format": "xbox-code-lines",
+   "note": "Use one of the three.",
+   "lines": [
+    "if32 0x00010114 == 0x420A6E69",
+    "w32 0x004FB0FC 0x40A49249",
+    "end"
+   ]
+  }
+ ]
+}

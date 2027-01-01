@@ -1,0 +1,25 @@
+EmuCoreB Cheats
+Every file names its source and its authors. sources.json gives the exact commits.
+
+Xemu Cheat Engine and Trainer, Copyright (c) 2026 Joshua, MIT
+  https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer
+  Raw codes converted to code lines, checks of the game's build added. Codes by Josh_7774 and LuC-iTA.
+
+Ninja Gaiden Black Trainer for xemu, Copyright (c) 2026 ngb-trainer contributors, MIT
+  https://github.com/aNdreyyy1338/ngb-xemu-trainer
+  One cheat, converted to code lines.
+
+XPatch360, Copyright (c) 2026 bobber360, MIT
+  https://github.com/bobber360/XPatch360
+  Patches by "bobber360 & Claude". Title names added, notes about the XPatch360 program taken out of the texts.
+
+xbased, by crazyriddler and contributors, GPL-3.0-or-later
+  https://github.com/crazyriddler/xbased
+  platforms/xbox/mods: unchanged. Authors, as each file says: xbased, Spook50, icup321, crazyriddler.
+  platforms/xbox/packs/4d530004-halo-combat-evolved.json: made from the trainers by Spook50 in cheats/4D530004.
+
+Xenia Canary game patches
+  https://github.com/xenia-canary/game-patches
+  Has no licence, so nothing is copied: platforms/xbox360/patches.json links each file at one commit.
+
+The licence texts are in LICENSES. The tools and the indexes of this repository are under GPL-3.0-or-later.

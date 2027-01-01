@@ -1,0 +1,27 @@
+title_name = "Gears of War"
+title_id = "4D5307D5"
+hash = "34849A59634915F6" # default.xex, title update 5
+
+# From XPatch360 by bobber360 (MIT), https://github.com/bobber360/XPatch360
+
+[[patch]]
+    name = "Resolution 1120x630"
+    desc = "Made for a real Xbox 360: renders at 1120x630 instead of 1280x720, the console scales it to the TV output. A big FPS gain with the 60 FPS patch (up to ~60, 40-50 in heavy scenes)."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x824bc444
+        value = 0x39600276
+
+    [[patch.be32]]
+        address = 0x824bc490
+        value = 0x39600276
+
+    [[patch.be32]]
+        address = 0x824bc550
+        value = 0x2f1f0460
+
+    [[patch.be32]]
+        address = 0x824bc558
+        value = 0x3be00460

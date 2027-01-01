@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 2,
+ "id": "4d530064-halo-2",
+ "platform": "xbox",
+ "title": "Halo 2",
+ "identities": [
+  {"titleId": "4D530064"}
+ ],
+ "builds": [
+  {
+   "xbeTime": "4158CC50",
+   "release": "NTSC and PAL, without a title update"
+  }
+ ],
+ "sourceUrl": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer/blob/fad32e3f3daff719d5f917425b7fc0b49ec64ad7/cheats/MS-100_4D530064.txt",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "infinite-ammo-no-reload",
+   "title": "Infinite Ammo, No Reload",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if32 0x00010114 == 0x4158CC50",
+    "w8 0x001031EA 0x90",
+    "w8 0x001031EB 0x90",
+    "end"
+   ]
+  }
+ ]
+}

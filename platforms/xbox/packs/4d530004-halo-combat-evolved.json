@@ -1,0 +1,176 @@
+{
+ "schemaVersion": 2,
+ "id": "4d530004-halo-combat-evolved",
+ "platform": "xbox",
+ "title": "Halo: Combat Evolved",
+ "identities": [
+  {"titleId": "4D530004"}
+ ],
+ "builds": [
+  {
+   "xbeTime": "3BC779C7",
+   "release": "NTSC, version 9"
+  },
+  {
+   "xbeTime": "3C434829",
+   "release": "PAL"
+  }
+ ],
+ "sourceUrl": "https://github.com/crazyriddler/xbased/tree/14f2164a8e914ff3e2a320339688fb7716db324a/cheats/4D530004",
+ "license": "GPL-3.0-or-later",
+ "blocks": [
+  {
+   "id": "never-die",
+   "title": "Never Die",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB50 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5230 1",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "no-fall-damage",
+   "title": "No Fall Damage",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB51 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5231 1",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "unlimited-ammo",
+   "title": "Unlimited Ammo",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB52 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5232 1",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "bottomless-clip",
+   "title": "Bottomless Clip",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB59 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5239 1",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "one-shot-kill",
+   "title": "One Shot Kill",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB57 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5237 1",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "medusa",
+   "title": "Medusa",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Enemies that see you die. A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB56 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5236 1",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "super-jump",
+   "title": "Super Jump",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB54 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5234 1",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "bump-possession",
+   "title": "Bump Possession",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Touch a character to take its place. A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB53 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5233 1",
+    "end",
+    "end"
+   ]
+  },
+  {
+   "id": "reflect-damage-effects",
+   "title": "Reflect Damage Effects",
+   "author": "Spook50",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "A switch of the game itself: it stays on until the game starts again.",
+   "lines": [
+    "if32 0x00010114 == 0x3BC779C7",
+    "w8 0x002FAB55 1",
+    "else",
+    "if32 0x00010114 == 0x3C434829",
+    "w8 0x002F5235 1",
+    "end",
+    "end"
+   ]
+  }
+ ]
+}

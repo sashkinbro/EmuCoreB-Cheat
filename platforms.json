@@ -1,0 +1,4 @@
+{"schemaVersion":2,"platforms":[
+{"id":"xbox","path":"platforms/xbox/index.json","sha256":"fe533fd51c2cd21565d994c172a9c68f258ef7d59f7650dcc2ef874ff122b8d3","sizeBytes":2795,"patches":{"path":"platforms/xbox/patches.json","sha256":"ad6ae1429ca4f7d098b3d285c3d5a35efcc1aaa3c1f2f11ed1573c602de31b6f","sizeBytes":13154}},
+{"id":"xbox360","path":"platforms/xbox360/index.json","sha256":"5d744d4a8dccd53d5bff9b7e046d7d2ceebd8cfb43cb99d4af2c7521d369d43c","sizeBytes":54,"patches":{"path":"platforms/xbox360/patches.json","sha256":"ffaf32c42ddc25329578528bfd0006176b0e04624289106c08b2391253b3862f","sizeBytes":344215}}
+]}

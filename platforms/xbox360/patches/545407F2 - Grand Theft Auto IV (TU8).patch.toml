@@ -1,0 +1,279 @@
+title_name = "Grand Theft Auto IV"
+title_id = "545407F2"
+hash = "797B4775D3BC9853" # default.xex, title update 8
+
+# From XPatch360 by bobber360 (MIT), https://github.com/bobber360/XPatch360
+
+[[patch]]
+    name = "Resolution 1120x630"
+    desc = "Made for a real Xbox 360: renders at 1120x630 instead of 1280x720 (close to the PS3 version), the console scales it to the TV output. Fewer GPU dips, sharper than 540p. Use only one resolution patch."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x828c0bec
+        value = 0x39600460
+
+    [[patch.be32]]
+        address = 0x828c0bf0
+        value = 0x48000018
+
+    [[patch.be32]]
+        address = 0x828c0c0c
+        value = 0x39200276
+
+    [[patch.be32]]
+        address = 0x828c0c10
+        value = 0x48000018
+
+[[patch]]
+    name = "Resolution 960x540"
+    desc = "Made for a real Xbox 360: renders at 960x540 instead of 1280x720, the console scales it to the TV output. The biggest FPS gain (often 40-60 FPS unlocked), but a softer image. Use only one resolution patch."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x828c0bec
+        value = 0x396003c0
+
+    [[patch.be32]]
+        address = 0x828c0bf0
+        value = 0x48000018
+
+    [[patch.be32]]
+        address = 0x828c0c0c
+        value = 0x3920021c
+
+    [[patch.be32]]
+        address = 0x828c0c10
+        value = 0x48000018
+
+[[patch]]
+    name = "Traffic & Pedestrian Density 70%"
+    desc = "Made for a real Xbox 360: 30% fewer cars, parked cars and pedestrians (also when missions set the density). Lighter on the CPU; on its own the FPS gain was small in tests."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x82a87000
+        value = 0x3f333333
+
+    [[patch.be32]]
+        address = 0x82a87010
+        value = 0x81630008
+
+    [[patch.be32]]
+        address = 0x82a87014
+        value = 0xc00b0000
+
+    [[patch.be32]]
+        address = 0x82a87018
+        value = 0x3d6082a8
+
+    [[patch.be32]]
+        address = 0x82a8701c
+        value = 0xc1ab7000
+
+    [[patch.be32]]
+        address = 0x82a87020
+        value = 0xec000372
+
+    [[patch.be32]]
+        address = 0x82a87024
+        value = 0x3d6082aa
+
+    [[patch.be32]]
+        address = 0x82a87028
+        value = 0xd00b1888
+
+    [[patch.be32]]
+        address = 0x82a8702c
+        value = 0xd00b188c
+
+    [[patch.be32]]
+        address = 0x82a87030
+        value = 0x4e800020
+
+    [[patch.be32]]
+        address = 0x82a87040
+        value = 0x81630008
+
+    [[patch.be32]]
+        address = 0x82a87044
+        value = 0xc00b0000
+
+    [[patch.be32]]
+        address = 0x82a87048
+        value = 0x3d6082a8
+
+    [[patch.be32]]
+        address = 0x82a8704c
+        value = 0xc1ab7000
+
+    [[patch.be32]]
+        address = 0x82a87050
+        value = 0xec000372
+
+    [[patch.be32]]
+        address = 0x82a87054
+        value = 0x3d6082aa
+
+    [[patch.be32]]
+        address = 0x82a87058
+        value = 0xd00b1888
+
+    [[patch.be32]]
+        address = 0x82a8705c
+        value = 0x4e800020
+
+    [[patch.be32]]
+        address = 0x82a87070
+        value = 0x81630008
+
+    [[patch.be32]]
+        address = 0x82a87074
+        value = 0xc00b0000
+
+    [[patch.be32]]
+        address = 0x82a87078
+        value = 0x3d6082a8
+
+    [[patch.be32]]
+        address = 0x82a8707c
+        value = 0xc1ab7000
+
+    [[patch.be32]]
+        address = 0x82a87080
+        value = 0xec000372
+
+    [[patch.be32]]
+        address = 0x82a87084
+        value = 0x3d6082aa
+
+    [[patch.be32]]
+        address = 0x82a87088
+        value = 0xd00b188c
+
+    [[patch.be32]]
+        address = 0x82a8708c
+        value = 0x4e800020
+
+    [[patch.be32]]
+        address = 0x82a870a0
+        value = 0x3d6082a8
+
+    [[patch.be32]]
+        address = 0x82a870a4
+        value = 0xc00b7000
+
+    [[patch.be32]]
+        address = 0x82a870a8
+        value = 0xec210032
+
+    [[patch.be32]]
+        address = 0x82a870ac
+        value = 0x3d6082aa
+
+    [[patch.be32]]
+        address = 0x82a870b0
+        value = 0xd02b2940
+
+    [[patch.be32]]
+        address = 0x82a870b4
+        value = 0x4e800020
+
+    [[patch.be32]]
+        address = 0x823f2ab0
+        value = 0x486945f0
+
+    [[patch.be32]]
+        address = 0x82598eb0
+        value = 0x484ee160
+
+    [[patch.be32]]
+        address = 0x82598ed0
+        value = 0x484ee170
+
+    [[patch.be32]]
+        address = 0x82598ee8
+        value = 0x484ee188
+
+    [[patch.be32]]
+        address = 0x82aa1888
+        value = 0x3f333333
+
+    [[patch.be32]]
+        address = 0x82aa188c
+        value = 0x3f333333
+
+    [[patch.be32]]
+        address = 0x82aa2940
+        value = 0x3f333333
+
+    [[patch.be32]]
+        address = 0x823a533c
+        value = 0x3d6082a8
+
+    [[patch.be32]]
+        address = 0x823a5344
+        value = 0xc00b7000
+
+    [[patch.be32]]
+        address = 0x823f486c
+        value = 0x3d6082a8
+
+    [[patch.be32]]
+        address = 0x823f4874
+        value = 0xc00b7000
+
+[[patch]]
+    name = "Cheap Audio Effects"
+    desc = "Made for a real Xbox 360: turns on the game's own hidden -cheapaudioeffects option. Cheaper real-time audio effects and no audio occlusion, so a little less CPU work. Hardly audible."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x82902ad8
+        value = 0x39600001
+
+    [[patch.be8]]
+        address = 0x831c6a77
+        value = 0x01
+
+[[patch]]
+    name = "Disable Warp Shadow"
+    desc = "Made for a real Xbox 360: skips one of the shadow passes, about +2-3 FPS in the city. Side effect: ugly, patchy shadow spots that get stuck on the ground and on car roofs. Only for those who want FPS over looks."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x82524830
+        value = 0x48000d28
+
+[[patch]]
+    name = "Disable Motion Blur"
+    desc = "Turns off the motion blur: the game uses its own final picture shader without motion blur."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x822d0bf8
+        value = 0x4800003c
+
+    [[patch.be32]]
+        address = 0x822cfd68
+        value = 0xec1ce028
+
+[[patch]]
+    name = "Car Detail Distance 50%"
+    desc = "The most detailed car models are only used up to half the distance (100 -> 50). Can help a little in heavy traffic. Cars still disappear at the same distance (200)."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x8237ab18
+        value = 0x60000000
+
+    [[patch.be32]]
+        address = 0x82aa1544
+        value = 0x42480000

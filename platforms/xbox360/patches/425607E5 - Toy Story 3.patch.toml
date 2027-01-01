@@ -1,0 +1,15 @@
+title_name = "Toy Story 3"
+title_id = "425607E5"
+hash = "A75D707A47A9A416" # default.xex, no title update
+
+# From XPatch360 by bobber360 (MIT), https://github.com/bobber360/XPatch360
+
+[[patch]]
+    name = "Skip Intro"
+    desc = "Skips the logo and intro videos at start. Uses the check of the game's own hidden skipStartupMovies option."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x825c8e14
+        value = 0x480000c4

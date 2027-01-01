@@ -1,0 +1,25 @@
+{
+ "schemaVersion": 2,
+ "id": "42530005-the-elder-scrolls-iii-morrowind-game-of-the-year-edition",
+ "platform": "xbox",
+ "title": "The Elder Scrolls III: Morrowind - Game of the Year Edition",
+ "identities": [
+  {"titleId": "42530005"}
+ ],
+ "builds": [],
+ "sourceUrl": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer/blob/fad32e3f3daff719d5f917425b7fc0b49ec64ad7/cheats/BS-005_42530005.txt",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "invert-the-look-axis",
+   "title": "Invert the Look Axis",
+   "author": "Josh_7774",
+   "category": "technical",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "w8 0x003D6125 0x00"
+   ]
+  }
+ ]
+}

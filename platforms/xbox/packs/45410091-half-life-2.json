@@ -1,0 +1,191 @@
+{
+ "schemaVersion": 2,
+ "id": "45410091-half-life-2",
+ "platform": "xbox",
+ "title": "Half-Life 2",
+ "identities": [
+  {"titleId": "45410091"}
+ ],
+ "builds": [
+  {
+   "xbeTime": "43500C6E",
+   "release": "NTSC and PAL"
+  }
+ ],
+ "sourceUrl": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer/blob/fad32e3f3daff719d5f917425b7fc0b49ec64ad7/cheats/EA-145_45410091.txt",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "infinite-health-999",
+   "title": "Infinite Health (999)",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w16 [0x0086858C]+0x7C 0x03E7",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-health-9999",
+   "title": "Infinite Health (9999)",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w16 [0x0086858C]+0x7C 0x270F",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-suit-999",
+   "title": "Infinite Suit (999)",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w16 [0x0086858C]+0xB48 0x03E7",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-suit-9999",
+   "title": "Infinite Suit (9999)",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w16 [0x0086858C]+0xB48 0x270F",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-aux-power",
+   "title": "Infinite AUX Power",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w32 [0x0086858C]+0xCF8 0x42C80000",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-mp7-ammo",
+   "title": "Infinite MP7 Ammo",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w8 [0x0086858C]+0x598 0xF0",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-mp7-grenades",
+   "title": "Infinite MP7 Grenades",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w8 [0x0086858C]+0x5AC 0x03",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-shotgun-ammo",
+   "title": "Infinite Shotgun Ammo",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w8 [0x0086858C]+0x5A4 0x0C",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-pulse-rifle-energy-ball-ammo",
+   "title": "Infinite Pulse Rifle Energy Ball Ammo",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w8 [0x0086858C]+0x5C0 0x0C",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-crossbow-ammo",
+   "title": "Infinite Crossbow Ammo",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w8 [0x0086858C]+0x5A0 0x04",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-rocket-launcher-ammo",
+   "title": "Infinite Rocket Launcher Ammo",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w8 [0x0086858C]+0x5A8 0x03",
+    "end"
+   ]
+  },
+  {
+   "id": "357-magnum-ammo-never-decreases",
+   "title": ".357 Magnum Ammo Never Decreases",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w8 0x0032F7ED 0x00",
+    "end"
+   ]
+  },
+  {
+   "id": "shotgun-alt-fire-ammo-never-decreases",
+   "title": "Shotgun Alt-Fire Ammo Never Decreases",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w8 0x00342132 0x00",
+    "end"
+   ]
+  },
+  {
+   "id": "view-doesn-t-tilt-when-taking-damage",
+   "title": "View Doesn't Tilt When Taking Damage",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Changes the game's code: to undo it, turn it off and start the game again.",
+   "lines": [
+    "if32 0x00010114 == 0x43500C6E",
+    "w32 0x002C05D6 0x90909090",
+    "w8 0x002C05DA 0x90",
+    "end"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+name: 60 fps
+description: The game presents every vblank (50 or 60 fps) instead of every other one (25-30), and beyond the display's rate with the frame rate uncapped. Its videos keep their speed.
+author: icup321 (XboxGraphicalPatches); xbased port
+
+# Splinter Cell: Double Agent (USA, Europe; version 2). The device's
+# presentation interval (the D3DPRESENT_PARAMETERS field it fills at
+# 0x2E3385) is 1 instead of 2. Converted by tools/mods/ips2mod.py.
+#
+# The loop that plays the logos and the introductions (0x398DA) shows a new
+# picture at each present: 60 a second of videos made at 30 (#971). Its call
+# at 0x399DE can wait for the video's own clock (BinkWait) and does not ask
+# it to; it does here.
+[default.xbe]
+0x002E3387: 02 -> 01
+0x000399D7: FF 75 08 -> 6A 01 90

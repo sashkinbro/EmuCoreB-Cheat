@@ -1,0 +1,37 @@
+{
+ "schemaVersion": 2,
+ "id": "5443000d-ninja-gaiden-black",
+ "platform": "xbox",
+ "title": "Ninja Gaiden Black",
+ "identities": [
+  {"titleId": "5443000D"}
+ ],
+ "builds": [
+  {
+   "check": "certificate version 5, North American region",
+   "release": "NTSC-U"
+  }
+ ],
+ "sourceUrl": "https://github.com/aNdreyyy1338/ngb-xemu-trainer/blob/f7b430b0383da70bf487a1b9368229a71ef49845/cheats.json",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "essence-99999",
+   "title": "Essence 99999",
+   "author": "aNdreyyy1338",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "The money of the shops. Also sets the flag that tells the game's own check the change was meant.",
+   "lines": [
+    "if32 [0x00010118]+0xAC == 5",
+    "if32 [0x00010118]+0xA0 & 0x1",
+    "if32 0x00589570 != 99999",
+    "w32 0x00589570 99999",
+    "w8 0x007F1A9A 1",
+    "end",
+    "end",
+    "end"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+title_name = "Need for Speed: Most Wanted"
+title_id = "454107D9"
+hash = "406DA35685AD7559" # default.xex, no title update, PAL
+
+# From XPatch360 by bobber360 (MIT), https://github.com/bobber360/XPatch360
+
+[[patch]]
+    name = "Disable Depth of Field"
+    desc = "Turns off depth of field and skips its render pass. Gives a few FPS."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x822241c0
+        value = 0x60000000
+
+    [[patch.be32]]
+        address = 0x82224280
+        value = 0x480000d4
+
+[[patch]]
+    name = "Disable Motion Blur"
+    desc = "Turns off the speed blur."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x82223ec8
+        value = 0x4800004c
+
+[[patch]]
+    name = "2x MSAA only"
+    desc = "Always 2x MSAA. The game switches between 2x and 4x by itself. Use only one MSAA or resolution patch."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x82441a78
+        value = 0x480001b0
+
+[[patch]]
+    name = "Disable MSAA"
+    desc = "No anti-aliasing, jagged edges. Use only one MSAA or resolution patch."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x82441a78
+        value = 0x4bffff8c
+
+[[patch]]
+    name = "1024x576"
+    desc = "The game's own SD mode with 2x MSAA: 50-60 FPS, but a softer picture. Use only one MSAA or resolution patch."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x8244034c
+        value = 0x48000074

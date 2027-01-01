@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 2,
+ "id": "4d530051-conker-live-reloaded",
+ "platform": "xbox",
+ "title": "Conker: Live & Reloaded",
+ "identities": [
+  {"titleId": "4D530051"}
+ ],
+ "builds": [
+  {
+   "xbeTime": "42713E36",
+   "release": "NTSC and PAL"
+  }
+ ],
+ "sourceUrl": "https://github.com/Joshua-1248/Xemu-Cheat-Engine-and-Trainer/blob/fad32e3f3daff719d5f917425b7fc0b49ec64ad7/cheats/MS-081_4D530051.txt",
+ "license": "MIT",
+ "blocks": [
+  {
+   "id": "infinite-health",
+   "title": "Infinite Health",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Single player.",
+   "lines": [
+    "if32 0x00010114 == 0x42713E36",
+    "w16 [0x0084A5F8]+0x3AE 0x0006",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-time-countdown",
+   "title": "Infinite Time (Countdown)",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Single player.",
+   "lines": [
+    "if32 0x00010114 == 0x42713E36",
+    "w16 [0x00801908]+0x7B0 0x3F48",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-ammo-smg",
+   "title": "Infinite Ammo (SMG)",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Single player.",
+   "lines": [
+    "if32 0x00010114 == 0x42713E36",
+    "w32 [[0x0084A694]+0x5C]+0x2A4 0x00000032",
+    "end"
+   ]
+  },
+  {
+   "id": "infinite-ammo-rocket-launcher",
+   "title": "Infinite Ammo (Rocket Launcher)",
+   "author": "Josh_7774",
+   "category": "cheat",
+   "format": "xbox-code-lines",
+   "note": "Single player.",
+   "lines": [
+    "if32 0x00010114 == 0x42713E36",
+    "w8 [[0x0084A694]+0x5C]+0x40 0x03",
+    "end"
+   ]
+  }
+ ]
+}

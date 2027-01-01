@@ -1,0 +1,61 @@
+title_name = "Rage"
+title_id = "425307EC"
+hash = "1EE88C90050675C6" # default.xex, title update 4
+
+# From XPatch360 by bobber360 (MIT), https://github.com/bobber360/XPatch360
+
+[[patch]]
+    name = "FOV 90"
+    desc = "Field of view 90 (default 80). Use only one FOV patch."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x8317ccdc
+        value = 0x3d008204
+
+    [[patch.be32]]
+        address = 0x8317ccf4
+        value = 0x38a8bf34
+
+    [[patch.be32]]
+        address = 0x835e5074
+        value = 0x39300000
+
+    [[patch.be32]]
+        address = 0x835e5088
+        value = 0x0000005a
+
+    [[patch.be32]]
+        address = 0x835e508c
+        value = 0x42b40000
+
+[[patch]]
+    name = "FOV 100"
+    desc = "Field of view 100 (default 80). Use only one FOV patch."
+    author = "bobber360 & Claude"
+    is_enabled = false
+
+    [[patch.be32]]
+        address = 0x8317ccdc
+        value = 0x3d008208
+
+    [[patch.be32]]
+        address = 0x8317ccf4
+        value = 0x38a8a9b4
+
+    [[patch.be32]]
+        address = 0x835e5068
+        value = 0x00000003
+
+    [[patch.be32]]
+        address = 0x835e5074
+        value = 0x31303000
+
+    [[patch.be32]]
+        address = 0x835e5088
+        value = 0x00000064
+
+    [[patch.be32]]
+        address = 0x835e508c
+        value = 0x42c80000
